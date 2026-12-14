@@ -1,22 +1,25 @@
-# ❚█══█❚ FITCONNECT-YOUR_GYMHUB: A-Gym-Website
+# Flex Fusion — Gym Management Website
 
-This website is built using only HTML, CSS, and JS. This project mainly focused on **CSS Design System** to make a website optimized and scalable.
+A multi-page gym website built with HTML, CSS, and vanilla JavaScript.
 
-## ABOUT CSS DESIGN SYSTEM
-A design system is a collection of design tokens, practices, and reusable components that helps keep things consistent for your design and product teams. Colors, typography, icons, and many more are related to styles that help determine how the brand is presented in the UI. As an added bonus, any major visual rebrands or redesigns can be managed at scale through the design system
+## Main features
 
+- Responsive gym landing page and course pages.
+- Booking page at `FIT-CONNECT-main/Booking Slot/index.html`.
+- Booking form with name, email, phone, date, session duration, and preferred session.
+- Client-side validation, saved booking list, and cancellation.
+- Duplicate date/session checks within the current browser.
 
-### Benefits of the CSS design system
+## Run locally
 
-Here are the main benefits of using a design system for CSS:
-- Make a website completely responsive
-- Saves you time and money in the long term
-- Responsive typography
-- Increases the consistency 
-- Decreases time spent on maintaining the code base 
-- Focuses teams on experience and implementation, etc.
+1. Clone the repository.
+2. Open `FIT-CONNECT-main/index.html` in a browser, or serve the repository with a local static server.
+3. Select **Connect Us** to open the booking page.
 
-## Project View
-To see a live preview of a website, click on the below link:
+## Booking storage limitation
 
-[**Click here**](https://fit-connect-your-gymhub.vercel.app/)
+The booking workflow currently uses browser `localStorage`. It is a front-end demonstration: bookings are visible only in the same browser profile and are not transmitted to gym staff or shared across devices. A production booking service requires a backend API, database, server-side availability checks, authentication, and transactional conflict prevention. Do not treat a local browser record as a confirmed real-world gym reservation.
+
+## Live preview
+
+[Fit Connect — Your Gymhub](https://fit-connect-your-gymhub.vercel.app/)
